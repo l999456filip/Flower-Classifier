@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: uv-flower-classifier
+Version: 0.1.0
+Summary: A trustworthy model to classify five types of flowers.
+Requires-Python: >=3.12
+Requires-Dist: ipykernel>=6.30.1
+Requires-Dist: matplotlib>=3.10.6
+Requires-Dist: numpy>=2.3.3
+Requires-Dist: opencv-contrib-python>=4.11.0.86
+Requires-Dist: paho-mqtt>=2.1.0
+Requires-Dist: pandas>=2.3.2
+Requires-Dist: pytest>=8.4.2
+Requires-Dist: scikit-learn>=1.7.2
+Requires-Dist: seaborn>=0.13.2
+Requires-Dist: torch>=2.8.0
+Requires-Dist: torchvision>=0.23.0

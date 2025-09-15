@@ -1,0 +1,10 @@
+torch
+torchvision
+opencv-contrib-python
+pillow
+numpy
+paho-mqtt
+scikit-learn
+matplotlib
+pandas
+seaborn

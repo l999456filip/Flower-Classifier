@@ -1,0 +1,21 @@
+[project]
+name = "uv-flower-classifier"
+version = "0.1.0"
+description = "A trustworthy model to classify five types of flowers."
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=6.30.1",
+    "matplotlib>=3.10.6",
+    "numpy>=2.3.3",
+    "opencv-contrib-python>=4.11.0.86",
+    "paho-mqtt>=2.1.0",
+    "pandas>=2.3.2",
+    "pytest>=8.4.2",
+    "scikit-learn>=1.7.2",
+    "seaborn>=0.13.2",
+    "torch>=2.8.0",
+    "torchvision>=0.23.0",
+]
+
+[tool.uv]
+# uv-specific configuration can go here

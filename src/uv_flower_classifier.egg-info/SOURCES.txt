@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/predict.py
+src/train.py
+src/uv_flower_classifier.egg-info/PKG-INFO
+src/uv_flower_classifier.egg-info/SOURCES.txt
+src/uv_flower_classifier.egg-info/dependency_links.txt
+src/uv_flower_classifier.egg-info/requires.txt
+src/uv_flower_classifier.egg-info/top_level.txt
+tests/test_predict.py
